@@ -1,7 +1,7 @@
 ## Menu
 
   - **Jour 1**
-    - [GitHub](Day1-GitHub.md)
-    - [Robotique](Day1-Robotique)
+    - [GitHub](https://github.com/Fabrique-Numerique/FormationMachinerie2019/wiki/Day1-Github)
+    - [Robotique](https://github.com/Fabrique-Numerique/FormationMachinerie2019/wiki/Day1-Robotique)
 
   - **Jour 2**
