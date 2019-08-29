@@ -22,4 +22,12 @@
 
 
   - Modification d'un fichier Markdown :
-    -
+    - Première approche de l'écriture d'un fichier *Markdown*
+    - Sauvegarde du fichier
+    - *Stage* du fichier sauvegardé
+    - Rédaction du *Commit*
+    - *Push* du *Commit*
+      - Actualisation vers *GitHub* des modifications effectuées sur les fichiers *clone* en local
+
+
+  - Conclusion : utilisation d'*Atom* pour la documentation de projet sur la plateforme *GitHub*
