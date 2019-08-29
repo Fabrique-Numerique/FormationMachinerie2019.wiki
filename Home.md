@@ -2,4 +2,4 @@
 
 ![](images/logoMPT.jpg)
 
-[] (http://mpt-abbeville.fr/)
+[Maison Pour Tous] (http://mpt-abbeville.fr/)
