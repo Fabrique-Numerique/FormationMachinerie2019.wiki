@@ -30,4 +30,7 @@
       - Actualisation vers *GitHub* des modifications effectuées sur les fichiers *clone* en local
 
 
+  - Lien pratique : [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+
+
   - Conclusion : utilisation d'*Atom* pour la documentation de projet sur la plateforme *GitHub*
