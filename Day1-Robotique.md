@@ -19,12 +19,12 @@
   - Orientation vers la construction d'un robot Télécommandé
     - différents types de montages et de commandes
       - Montage 1 : Télécommande mix + Servomoteur
-        - ![](exemple1.jpg)
-        - ![](montage1.jpg)
+        - ![Exemple 1](exemple1.jpg)
+        - ![Montage 1](montage1.jpg)
       - Montage 2 : Télécommande mix + driver ESC
-        - ![](montage2.jpg)
+        - ![Montage 2](montage2.jpg)
       - Montage 3 : Télécommande Standart + driver ESC + tinyMixer FingerTech
-        - ![](montage3.jpg)
+        - ![Montage 3](montage3.jpg)
 
 
   - Outils en ligne :
