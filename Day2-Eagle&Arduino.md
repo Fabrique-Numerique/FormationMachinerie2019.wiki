@@ -16,4 +16,62 @@
   - Prototypage électronique
       - Branchement d'une *LED* avec une *résistance*
       ![Branchement1](images/)
-      -
+      - code simple pour faire clignoter une *LED*
+      ``` C++
+      void setup()
+      {
+        pinMode(13,OUTPUT);
+      }
+
+      void loop()
+      {
+        digitalWrite(13,HIGH);
+        delay(1000);
+        digitalWrite(13,LOW);
+        delay(1000);
+      }
+      ```
+      - Branchement de deux *LED* avec *résistances*
+      ![Branchement2](images/)
+      - code avec varible, incrémentation et si/sinon
+      ``` C++
+      const int pinLed = 13;
+      const int pinLed2 = 12;
+      boolean etat = true ;
+      int mult = 1 ;
+
+      void setup()
+      {
+        pinMode(pinLed, OUTPUT);
+        pinMode(pinLed2, OUTPUT);
+      }
+
+      void loop()
+      {
+        digitalWrite(pinLed, !etat);
+        delay(200 * mult);
+        digitalWrite(pinLed, etat);
+        delay(200 * mult);
+
+        //Incrementation
+        //mult = mult + 1;
+        //mult++;
+        //mult+=1;
+        //mult+=2;
+
+        //Si/sinon
+        if {
+        } (mult > 6)
+        {
+          mult = 1;
+          digitalWrite(pinLed2, false);
+        }
+        else
+        {
+          if (mult >= 4) digitalWrite(pinLed2, true);
+
+          mult++;
+        }
+        }
+      ```
+      - 
