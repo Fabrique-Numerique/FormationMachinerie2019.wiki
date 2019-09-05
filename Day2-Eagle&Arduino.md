@@ -6,7 +6,7 @@
 - Création de carte électronique à l'aide d'Eagle
     - Commande en ligne des cartes personnalisées possible par :
         - [Seedstudio](https://www.seeedstudio.com/)
-        - [JLCPCB][https://jlcpcb.com/]
+        - [JLCPCB](https://jlcpcb.com/)
 
 
   - Révision des lois électriques
@@ -74,4 +74,4 @@
         }
         }
       ```
-      - 
+      -
