@@ -74,4 +74,35 @@
         }
         }
       ```
-      -
+      - exemple de code avec *for*
+      ```C++
+      void loop()
+      {
+        for (int i=0;i<4;i++)
+        {
+          digitalWrite(pinLed, !etat);
+          delay(200 * mult);
+          digitalWrite(pinLed, etat);
+          delay(200 * mult);
+        }
+      }
+      ```
+      - exemple de fonction
+      ```C++
+      void clignot();
+
+      void setup()
+      {}
+
+      void loop()
+      {}
+
+      void clignot(int ti, int t2)
+      {
+        digitalWrite(pinLed, !etat);
+        delay(t1);
+        digitalWrite(pinLed2, etat);
+        delay(t2);
+      }
+      ```
+      
