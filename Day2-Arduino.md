@@ -1,21 +1,9 @@
 ## Jour 2
 
-- Première approche des cartes électroniques
-
-
-- Création de carte électronique à l'aide d'Eagle
-    - Commande en ligne des cartes personnalisées possible par :
-        - [Seedstudio](https://www.seeedstudio.com/)
-        - [JLCPCB](https://jlcpcb.com/)
-
-
-  - Révision des lois électriques
-    - Point sur le calcule des résistances
-
 
   - Prototypage électronique
       - Branchement d'une *LED* avec une *résistance*
-      ![Branchement1](images/)
+      ![Branchement1](images/led1.jpg)
       - code simple pour faire clignoter une *LED*
       ``` C++
       void setup()
@@ -32,7 +20,7 @@
       }
       ```
       - Branchement de deux *LED* avec *résistances*
-      ![Branchement2](images/)
+      ![Branchement2](images/led2.jpg)
       - code avec varible, incrémentation et si/sinon
       ``` C++
       const int pinLed = 13;
@@ -105,4 +93,4 @@
         delay(t2);
       }
       ```
-      -
+    
