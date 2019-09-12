@@ -1,6 +1,6 @@
 ## Jour 3
 
-  - Retour sur le code du Chenillard
+  - Retour sur le code du ***Chenillard***
     - explication des tableaux de fonction à une ou plusieurs dimensions
     ![tab](images/tab.jpg)
 
@@ -18,7 +18,8 @@
 
 
   - Exercice d'utilisation des servomoteurs
-    - prototypage du circuit sur [*Tinkercad*](https://www.tinkercad.com/dashboard?type=circuits&collection=designs)
+    - écriture du code et prototypage du circuit sur [*Tinkercad*](https://www.tinkercad.com/)
+    ![tinkercad](images/tinkerservo.png)
     - utilisation d'une librairie dédiée aux servomoteurs
     ```C++
     #include <Servo.h>
