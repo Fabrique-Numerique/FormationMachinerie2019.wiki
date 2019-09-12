@@ -22,10 +22,6 @@
       for (int i = 0; i < 6; i++)
       {
         digitalWrite(pinLed[i], HIGH);
-        delay(waitTime);
-      }
-      for (int i = 0; i < 6; i++)
-      {
         digitalWrite(pinLed[i], LOW);
         delay(waitTime);
       }
@@ -37,22 +33,21 @@
 ```` C++
       int pinLed[] = {13, 12, 11, 10, 9, 8};
       int waitTime = 500;
-      boolean lum = HIGH;
       void setup()
       {
         for (int i = 0; i < 6; i++)
-          pinMode(pinLed[i], lum);
+          pinMode(pinLed[i], HIGH);
       }
       void loop()
       {
       for (int i = 0; i < 6; i++)
       {
-        digitalWrite(pinLed[i], lum);
+        digitalWrite(pinLed[i], HIGH);
         delay(waitTime);
       }
       for (int i = 0; i < 6; i++)
       {
-        digitalWrite(pinLed[i], !lum);
+        digitalWrite(pinLed[i], LOW);
         delay(waitTime);
       }
 ````
