@@ -1,3 +1,5 @@
+##Jour 3
+
 - Retour sur le code du Chenillard
 - explication des tableaux de fonction
 !(images/)
