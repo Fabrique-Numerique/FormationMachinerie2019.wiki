@@ -8,6 +8,6 @@
   - 2 roues
   - 1 roue libre à bille métal
 
-- [ ] Réalisation du chassis
+- [X] Réalisation du chassis
 
-- [ ] MAJ du wiki
+- [X] MAJ du wiki
